@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: devsecops-api-config
+  namespace: devsecops-demo
+data:
+  ENVIRONMENT: dev
+  LOG_LEVEL: INFO

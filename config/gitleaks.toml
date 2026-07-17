@@ -1,0 +1,8 @@
+title = "gitleaks config for devsecops portfolio"
+
+[allowlist]
+description = "Allow local demo placeholders only"
+regexes = [
+  "123456789012",
+  "example.com"
+]

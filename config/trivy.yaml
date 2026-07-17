@@ -1,0 +1,13 @@
+severity:
+  - CRITICAL
+  - HIGH
+ignore-unfixed: true
+scanners:
+  - vuln
+  - config
+  - secret
+  - license
+skip-dirs:
+  - .git
+  - .venv
+  - node_modules

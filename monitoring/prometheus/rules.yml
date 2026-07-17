@@ -1,0 +1,11 @@
+groups:
+  - name: service-slo-demo
+    rules:
+      - alert: HighErrorRate
+        expr: sum(rate(http_requests_total{status=~"5.."}[5m])) > 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "FastAPI service returning 5xx errors"
+          description: "Investigate recent deployments, logs, and readiness status."
